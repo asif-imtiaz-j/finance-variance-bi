@@ -1,0 +1,5 @@
+Dept,Account,Month,ActualAmount
+Finance,6001,2025-01,118500
+Finance,6001,2025-02,131250
+Ops,7002,2025-01,99000
+Ops,7002,2025-02,98600
